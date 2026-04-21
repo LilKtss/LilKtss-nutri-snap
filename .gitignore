@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+nutri_snap.db
+*.db
+*.sqlite*
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Android / Gradle / IDE
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+*.keystore
+captures/
+.cxx/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
